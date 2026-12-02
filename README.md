@@ -1,2 +1,2 @@
 # .github
-Syntropic Signal — org profile
+Syntropic org profile
